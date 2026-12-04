@@ -1,0 +1,14 @@
+data,tipo,descricao,valor,categoria
+2025-01-05,receita,Salário,5200.00,Trabalho
+2025-01-08,despesa,Aluguel,1500.00,Moradia
+2025-01-12,despesa,Mercado,680.00,Alimentação
+2025-01-20,despesa,Transporte,320.00,Transporte
+2025-02-05,receita,Salário,5200.00,Trabalho
+2025-02-07,receita,Freelance automação,900.00,Extra
+2025-02-10,despesa,Aluguel,1500.00,Moradia
+2025-02-14,despesa,Mercado,740.00,Alimentação
+2025-02-22,despesa,Curso online,199.90,Educação
+2025-03-05,receita,Salário,5200.00,Trabalho
+2025-03-10,despesa,Aluguel,1500.00,Moradia
+2025-03-15,despesa,Mercado,710.00,Alimentação
+2025-03-18,despesa,Academia,120.00,Saúde
